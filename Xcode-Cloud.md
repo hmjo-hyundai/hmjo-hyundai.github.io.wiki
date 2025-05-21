@@ -135,3 +135,10 @@ actions:
 
 ![image](https://github.com/user-attachments/assets/5cb49a02-8e01-4aa5-9aa4-12dd8f0ab244)
 
+
+## 다른 후기들
+
+Xcode Cloud + Firebase 사용 가능함.
+스냅샷 테스트 가능!
+GUI 환경이라 좋음
+슬랙 웹훅 지원 (특별한 장점은 아님)
