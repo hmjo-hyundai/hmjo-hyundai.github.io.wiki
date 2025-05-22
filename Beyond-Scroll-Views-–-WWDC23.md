@@ -13,8 +13,12 @@ safeAreaPadding을 이용해 콘텐츠와 안전 영역 사이에 간격을 쉽�
 ScrollView {
     // 콘텐츠
 }
-.safeAreaPadding(.horizontal, 16)
+.safeAreaPadding(.horizontal, 20)
 ```
+
+![image](https://github.com/user-attachments/assets/c6f33cfa-0f40-4182-971b-ccc5364b3f6a)
+
+
 
 Content Margins
 
