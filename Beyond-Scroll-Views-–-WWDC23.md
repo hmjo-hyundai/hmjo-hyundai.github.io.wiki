@@ -9,7 +9,7 @@ Beyond Scroll Views – WWDC23
 Safe Area Padding
 
 safeAreaPadding을 이용해 콘텐츠와 안전 영역 사이에 간격을 쉽게 조절할 수 있습니다.
-```
+``` swift
 ScrollView {
     // 콘텐츠
 }
@@ -20,7 +20,7 @@ Content Margins
 
 contentMargins를 통해 ScrollView 내부 콘텐츠 주변 여백을 정밀하게 설정할 수 있습니다.
 
-```
+``` swift
 ScrollView {
     // 콘텐츠
 }
@@ -33,7 +33,8 @@ ScrollView {
 ScrollViewReader 사용
 
 ScrollViewReader를 사용하면 특정 위치로 즉시 스크롤하거나, 현재 스크롤 위치를 추적할 수 있습니다.
-```
+
+``` swift
 ScrollViewReader { proxy in
     ScrollView {
         // 콘텐츠
@@ -50,7 +51,8 @@ ScrollViewReader { proxy in
 스크롤에 따라 콘텐츠에 동적인 애니메이션을 적용할 수 있습니다.
 
 예시: 스크롤 위치에 따른 이미지 투명도 변경
-```
+
+``` swift
 ScrollView {
     ForEach(items) { item in
         Image(item.imageName)
