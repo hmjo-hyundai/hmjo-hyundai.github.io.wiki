@@ -30,6 +30,7 @@ ScrollView {
 }
 .contentMargins(EdgeInsets(top: 0, leading: 16, bottom: 0, trailing: 16))
 ```
+![image](https://github.com/user-attachments/assets/e86ef0e8-46c2-4844-8b56-5b6a2faac0ee)
 
 
 2. 콘텐츠 오프셋 관리
@@ -48,6 +49,7 @@ ScrollViewReader { proxy in
     }
 }
 ```
+![image](https://github.com/user-attachments/assets/3af9d47c-56fb-44a5-8ca1-c414b108e503)
 
 
 3. 스크롤 전환 효과 (Scroll Transitions)
@@ -68,5 +70,23 @@ ScrollView {
 calculateOpacity(for:) 함수는 스크롤 위치에 따라 투명도를 동적으로 계산합니다.
 
 
+``` swift
+.scrollTransition(axis: .horizontal) { content, phase in
+                content
+                    .scaleEffect(
+                        x: phase.isIdentity ? 1.0 : 0.80,
+                        y: phase.isIdentity ? 1.0 : 0.80)
+            }}
+```
+스크롤 트랜지션 효과 
+
 
  - [WWDC23 세션 10159: Beyond Scroll Views](https://developer.apple.com/videos/play/wwdc2023/10159/)
+
+
+
+> contentMargins 17..
+> safeAreaPadding 17..
+> ScrollViewReader 14..
+> scrollPosition 17..
+> scrollTransition 17..
