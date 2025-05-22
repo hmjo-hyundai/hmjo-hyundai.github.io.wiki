@@ -80,6 +80,9 @@ calculateOpacity(for:) 함수는 스크롤 위치에 따라 투명도를 동적�
 ```
 스크롤 트랜지션 효과 
 
+![image](https://github.com/user-attachments/assets/aa97b81f-63e0-480f-a2b6-75bf2bd3f010)
+
+
 
  - [WWDC23 세션 10159: Beyond Scroll Views](https://developer.apple.com/videos/play/wwdc2023/10159/)
 
