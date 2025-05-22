@@ -91,5 +91,6 @@ calculateOpacity(for:) 함수는 스크롤 위치에 따라 투명도를 동적�
 > contentMargins 17..
 > safeAreaPadding 17..
 > ScrollViewReader 14..
+> scrollTargetBehavior 17..
 > scrollPosition 17..
 > scrollTransition 17..
